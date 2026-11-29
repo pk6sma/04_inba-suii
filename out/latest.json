@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T22:05:47.495885+09:00",
+  "generated_at": "2026-11-29T22:11:23.435971+09:00",
   "sources": {
     "mizukan": {
       "observed_at": "2026-11-29T22:00:00+09:00",
-      "fetched_at": "2026-11-29T22:05:46.916422+09:00",
+      "fetched_at": "2026-11-29T22:11:22.848841+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
@@ -12,7 +12,7 @@
     "chiba_suibo": {
       "observed_at": "2026-11-29T22:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-11-29T22:05:47.472207+09:00",
+      "fetched_at": "2026-11-29T22:11:23.415530+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -44,7 +44,7 @@
       "water_icon": "ico_010121_suii_1_0.gif",
       "water_icon_code": "1_0",
       "level": "no_threshold",
-      "trend": "up",
+      "trend": "flat",
       "delta_1h": 0.01
     },
     {
@@ -83,7 +83,7 @@
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.23
     },
     {
@@ -96,7 +96,7 @@
       "water_icon": "ico_010121_suii_0_1.gif",
       "water_icon_code": "0_1",
       "level": "no_threshold",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": 0.0
     },
     {
@@ -109,7 +109,7 @@
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": 0.01
     },
     {
@@ -133,7 +133,7 @@
       "status": "ok",
       "observed_at": "2026-11-29T22:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-11-29T22:05:47.472207+09:00",
+      "fetched_at": "2026-11-29T22:11:23.415530+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -147,10 +147,10 @@
       "status": "ok",
       "observed_at": "2026-11-29T22:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-11-29T22:05:47.472207+09:00",
+      "fetched_at": "2026-11-29T22:11:23.415530+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "up",
+      "trend": "flat",
       "delta_1h": 0.02
     },
     {
@@ -161,10 +161,10 @@
       "status": "ok",
       "observed_at": "2026-11-29T22:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-11-29T22:05:47.472207+09:00",
+      "fetched_at": "2026-11-29T22:11:23.415530+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.02
     }
   ],
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261129-2205.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261129-2211.png"
 }
