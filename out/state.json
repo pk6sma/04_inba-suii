@@ -51,7 +51,7 @@
     "kaburagi": {
       "level": "normal",
       "level_m": 2.39,
-      "observed_at": "2026-12-03T04:30:00+09:00",
+      "observed_at": "2026-12-03T04:40:00+09:00",
       "last_events": {
         "standby": "2026-11-18T05:51:06.610297+09:00"
       }
@@ -59,15 +59,15 @@
     "kitainba": {
       "level": "normal",
       "level_m": 2.32,
-      "observed_at": "2026-12-03T04:30:00+09:00",
+      "observed_at": "2026-12-03T04:40:00+09:00",
       "last_events": {}
     },
     "nishiinba": {
       "level": "normal",
       "level_m": 2.34,
-      "observed_at": "2026-12-03T04:30:00+09:00",
+      "observed_at": "2026-12-03T04:40:00+09:00",
       "last_events": {}
     }
   },
-  "updated_at": "2026-12-03T04:43:05.840024+09:00"
+  "updated_at": "2026-12-03T04:51:33.606959+09:00"
 }
