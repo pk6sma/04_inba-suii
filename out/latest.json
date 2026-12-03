@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T02:01:13.120605+09:00",
+  "generated_at": "2026-12-04T02:10:48.967545+09:00",
   "sources": {
     "mizukan": {
-      "observed_at": "2026-12-04T01:50:00+09:00",
-      "fetched_at": "2026-12-04T02:01:12.306277+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
+      "fetched_at": "2026-12-04T02:10:48.430441+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
       "http_status": 200
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-04T02:01:13.096638+09:00",
+      "fetched_at": "2026-12-04T02:10:48.954310+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2414,
@@ -27,25 +27,25 @@
       "source": "mizukan",
       "level_m": 0.94,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
       "trend": "flat",
-      "delta_1h": 0.02
+      "delta_1h": 0.01
     },
     {
       "id": "nagato",
       "name": "長門川",
       "source": "mizukan",
-      "level_m": 1.0,
+      "level_m": 1.01,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
-      "water_icon": "ico_010121_suii_1_2.gif",
-      "water_icon_code": "1_2",
+      "observed_at": "2026-12-04T02:00:00+09:00",
+      "water_icon": "ico_010121_suii_1_0.gif",
+      "water_icon_code": "1_0",
       "level": "no_threshold",
-      "trend": "flat",
-      "delta_1h": 0.02
+      "trend": "up",
+      "delta_1h": 0.03
     },
     {
       "id": "hatori",
@@ -53,25 +53,25 @@
       "source": "mizukan",
       "level_m": 2.43,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
-      "delta_1h": 0.02
+      "trend": "flat",
+      "delta_1h": 0.01
     },
     {
       "id": "amado",
       "name": "花見川｜天戸",
       "source": "mizukan",
-      "level_m": 4.38,
+      "level_m": 4.39,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
-      "delta_1h": -0.01
+      "trend": "up",
+      "delta_1h": 0.0
     },
     {
       "id": "kemigawa",
@@ -79,12 +79,12 @@
       "source": "mizukan",
       "level_m": 1.03,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
-      "delta_1h": -0.03
+      "trend": "flat",
+      "delta_1h": -0.07
     },
     {
       "id": "inba_average",
@@ -92,7 +92,7 @@
       "source": "mizukan",
       "level_m": 2.33,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_0_2.gif",
       "water_icon_code": "0_2",
       "level": "no_threshold",
@@ -105,7 +105,7 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -116,24 +116,24 @@
       "id": "usui_aux",
       "name": "西印旛沼｜臼井（補助値）",
       "source": "mizukan",
-      "level_m": 2.34,
+      "level_m": 2.35,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "flat",
-      "delta_1h": -0.01
+      "trend": "up",
+      "delta_1h": 0.0
     },
     {
       "id": "kaburagi",
       "name": "高崎川｜鏑木橋",
       "source": "chiba_suibo",
-      "level_m": 2.47,
+      "level_m": 2.46,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-04T02:01:13.096638+09:00",
+      "fetched_at": "2026-12-04T02:10:48.954310+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "down",
@@ -145,12 +145,12 @@
       "source": "chiba_suibo",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-04T02:01:13.096638+09:00",
+      "fetched_at": "2026-12-04T02:10:48.954310+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": 0.0
     },
     {
@@ -159,9 +159,9 @@
       "source": "chiba_suibo",
       "level_m": 2.34,
       "status": "ok",
-      "observed_at": "2026-12-04T01:50:00+09:00",
+      "observed_at": "2026-12-04T02:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-04T02:01:13.096638+09:00",
+      "fetched_at": "2026-12-04T02:10:48.954310+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261204-0201.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261204-0210.png"
 }
