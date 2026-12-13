@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T04:10:50.752386+09:00",
+  "generated_at": "2026-12-14T04:20:50.367971+09:00",
   "sources": {
     "mizukan": {
       "observed_at": "2026-12-14T03:20:00+09:00",
-      "fetched_at": "2026-12-14T04:10:49.543302+09:00",
+      "fetched_at": "2026-12-14T04:20:49.458908+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
       "http_status": 200
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "observed_at": "2026-12-14T04:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-14T04:10:50.734633+09:00",
+      "fetched_at": "2026-12-14T04:20:50.344102+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -129,14 +129,14 @@
       "id": "kaburagi",
       "name": "高崎川｜鏑木橋",
       "source": "chiba_suibo",
-      "level_m": 2.51,
+      "level_m": 2.52,
       "status": "ok",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "observed_at": "2026-12-14T04:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-14T04:10:50.734633+09:00",
+      "fetched_at": "2026-12-14T04:20:50.344102+09:00",
       "stale_suspect": true,
       "level": "normal",
-      "trend": "flat",
+      "trend": "up",
       "delta_1h": 0.02
     },
     {
@@ -145,9 +145,9 @@
       "source": "chiba_suibo",
       "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "observed_at": "2026-12-14T04:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-14T04:10:50.734633+09:00",
+      "fetched_at": "2026-12-14T04:20:50.344102+09:00",
       "stale_suspect": true,
       "level": "normal",
       "trend": "flat",
@@ -159,9 +159,9 @@
       "source": "chiba_suibo",
       "level_m": 2.34,
       "status": "ok",
-      "observed_at": "2026-12-14T04:00:00+09:00",
+      "observed_at": "2026-12-14T04:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-14T04:10:50.734633+09:00",
+      "fetched_at": "2026-12-14T04:20:50.344102+09:00",
       "stale_suspect": true,
       "level": "normal",
       "trend": "flat",
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261214-0410.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261214-0420.png"
 }
