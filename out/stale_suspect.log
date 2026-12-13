@@ -27,3 +27,6 @@
 {"generated_at": "2026-12-14T05:30:56.583063+09:00", "station_id": "kaburagi", "county_observed_at": "2026-12-14T05:20:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 120.0}
 {"generated_at": "2026-12-14T05:30:56.583063+09:00", "station_id": "kitainba", "county_observed_at": "2026-12-14T05:20:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 120.0}
 {"generated_at": "2026-12-14T05:30:56.583063+09:00", "station_id": "nishiinba", "county_observed_at": "2026-12-14T05:20:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 120.0}
+{"generated_at": "2026-12-14T05:41:02.829261+09:00", "station_id": "kaburagi", "county_observed_at": "2026-12-14T05:30:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 130.0}
+{"generated_at": "2026-12-14T05:41:02.829261+09:00", "station_id": "kitainba", "county_observed_at": "2026-12-14T05:30:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 130.0}
+{"generated_at": "2026-12-14T05:41:02.829261+09:00", "station_id": "nishiinba", "county_observed_at": "2026-12-14T05:30:00+09:00", "mizukan_observed_at": "2026-12-14T03:20:00+09:00", "difference_minutes": 130.0}
