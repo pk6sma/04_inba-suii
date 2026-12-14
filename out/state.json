@@ -2,56 +2,56 @@
   "stations": {
     "ajiki": {
       "level": "no_threshold",
-      "level_m": 1.33,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "level_m": 1.31,
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "nagato": {
       "level": "no_threshold",
-      "level_m": 1.62,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "level_m": 1.63,
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "hatori": {
       "level": "no_threshold",
-      "level_m": 2.6,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "level_m": 2.59,
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "amado": {
       "level": "no_threshold",
       "level_m": 4.27,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "kemigawa": {
       "level": "no_threshold",
-      "level_m": 0.82,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "level_m": 0.84,
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "inba_average": {
       "level": "no_threshold",
       "level_m": 2.39,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "yoshitaka_aux": {
       "level": "no_threshold",
       "level_m": 2.35,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "usui_aux": {
       "level": "no_threshold",
       "level_m": 2.42,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "kaburagi": {
       "level": "normal",
-      "level_m": 2.65,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "level_m": 2.64,
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {
         "standby": "2026-11-18T05:51:06.610297+09:00"
       }
@@ -59,7 +59,7 @@
     "kitainba": {
       "level": "normal",
       "level_m": 2.35,
-      "observed_at": "2026-12-14T15:00:00+09:00",
+      "observed_at": "2026-12-14T15:10:00+09:00",
       "last_events": {}
     },
     "nishiinba": {
@@ -69,5 +69,5 @@
       "last_events": {}
     }
   },
-  "updated_at": "2026-12-14T15:10:43.427415+09:00"
+  "updated_at": "2026-12-14T15:20:43.440310+09:00"
 }
