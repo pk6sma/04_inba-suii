@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T14:10:39.266676+09:00",
+  "generated_at": "2026-12-15T14:21:00.901541+09:00",
   "sources": {
     "mizukan": {
       "observed_at": null,
-      "fetched_at": "2026-12-15T14:10:38.605909+09:00",
+      "fetched_at": "2026-12-15T14:21:00.358144+09:00",
       "status": "fetch_failed",
       "error": "Non-numeric water level",
       "encoding": "shift_jis",
@@ -13,7 +13,7 @@
     "chiba_suibo": {
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T14:10:39.254267+09:00",
+      "fetched_at": "2026-12-15T14:21:00.887860+09:00",
       "status": "fetch_failed",
       "encoding": "shift_jis",
       "response_bytes": 2355,
@@ -114,15 +114,15 @@
       "id": "kaburagi",
       "name": "高崎川｜鏑木橋",
       "source": "chiba_suibo",
-      "level_m": 2.45,
+      "level_m": 2.46,
       "status": "ok",
-      "observed_at": "2026-12-15T14:00:00+09:00",
+      "observed_at": "2026-12-15T14:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T14:10:39.254267+09:00",
+      "fetched_at": "2026-12-15T14:21:00.887860+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "trend": "up",
+      "delta_1h": 0.01
     },
     {
       "id": "kitainba",
@@ -130,9 +130,9 @@
       "source": "chiba_suibo",
       "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-15T14:00:00+09:00",
+      "observed_at": "2026-12-15T14:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T14:10:39.254267+09:00",
+      "fetched_at": "2026-12-15T14:21:00.887860+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -146,7 +146,7 @@
       "status": "fetch_failed",
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T14:10:39.254267+09:00",
+      "fetched_at": "2026-12-15T14:21:00.887860+09:00",
       "error": "Unreadable station time/value: 西印旛沼",
       "stale_suspect": false,
       "level": null,
@@ -163,5 +163,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1410.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1421.png"
 }
