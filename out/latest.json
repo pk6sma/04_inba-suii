@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T11:10:59.133418+09:00",
+  "generated_at": "2026-12-15T11:21:04.980608+09:00",
   "sources": {
     "mizukan": {
       "observed_at": null,
-      "fetched_at": "2026-12-15T11:10:58.468339+09:00",
+      "fetched_at": "2026-12-15T11:21:04.312340+09:00",
       "status": "fetch_failed",
       "error": "Non-numeric water level",
       "encoding": "shift_jis",
@@ -13,7 +13,7 @@
     "chiba_suibo": {
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T11:10:59.115985+09:00",
+      "fetched_at": "2026-12-15T11:21:04.965194+09:00",
       "status": "fetch_failed",
       "encoding": "shift_jis",
       "response_bytes": 2355,
@@ -116,12 +116,12 @@
       "source": "chiba_suibo",
       "level_m": 2.46,
       "status": "ok",
-      "observed_at": "2026-12-15T11:00:00+09:00",
+      "observed_at": "2026-12-15T11:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T11:10:59.115985+09:00",
+      "fetched_at": "2026-12-15T11:21:04.965194+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "up",
+      "trend": "flat",
       "delta_1h": 0.01
     },
     {
@@ -130,9 +130,9 @@
       "source": "chiba_suibo",
       "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-15T11:00:00+09:00",
+      "observed_at": "2026-12-15T11:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T11:10:59.115985+09:00",
+      "fetched_at": "2026-12-15T11:21:04.965194+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -146,7 +146,7 @@
       "status": "fetch_failed",
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T11:10:59.115985+09:00",
+      "fetched_at": "2026-12-15T11:21:04.965194+09:00",
       "error": "Unreadable station time/value: 西印旛沼",
       "stale_suspect": false,
       "level": null,
@@ -163,5 +163,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1110.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1121.png"
 }
