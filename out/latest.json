@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T10:21:09.651705+09:00",
+  "generated_at": "2026-12-15T10:31:27.298319+09:00",
   "sources": {
     "mizukan": {
       "observed_at": null,
-      "fetched_at": "2026-12-15T10:21:08.891644+09:00",
+      "fetched_at": "2026-12-15T10:31:26.143832+09:00",
       "status": "fetch_failed",
       "error": "Non-numeric water level",
       "encoding": "shift_jis",
@@ -13,7 +13,7 @@
     "chiba_suibo": {
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T10:21:09.636989+09:00",
+      "fetched_at": "2026-12-15T10:31:27.284944+09:00",
       "status": "fetch_failed",
       "encoding": "shift_jis",
       "response_bytes": 2387,
@@ -114,29 +114,29 @@
       "id": "kaburagi",
       "name": "高崎川｜鏑木橋",
       "source": "chiba_suibo",
-      "level_m": 2.45,
+      "level_m": 2.44,
       "status": "ok",
-      "observed_at": "2026-12-15T10:10:00+09:00",
+      "observed_at": "2026-12-15T10:20:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T10:21:09.636989+09:00",
+      "fetched_at": "2026-12-15T10:31:27.284944+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "trend": "down",
+      "delta_1h": -0.01
     },
     {
       "id": "kitainba",
       "name": "北印旛沼",
       "source": "chiba_suibo",
-      "level_m": 2.31,
+      "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-15T10:10:00+09:00",
+      "observed_at": "2026-12-15T10:20:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T10:21:09.636989+09:00",
+      "fetched_at": "2026-12-15T10:31:27.284944+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "flat",
-      "delta_1h": -0.01
+      "trend": "up",
+      "delta_1h": 0.01
     },
     {
       "id": "nishiinba",
@@ -146,7 +146,7 @@
       "status": "fetch_failed",
       "observed_at": null,
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-15T10:21:09.636989+09:00",
+      "fetched_at": "2026-12-15T10:31:27.284944+09:00",
       "error": "Unreadable station time/value: 西印旛沼",
       "stale_suspect": false,
       "level": null,
@@ -163,5 +163,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1021.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261215-1031.png"
 }
