@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T16:51:09.009399+09:00",
+  "generated_at": "2026-12-16T17:01:29.722313+09:00",
   "sources": {
     "mizukan": {
       "observed_at": null,
-      "fetched_at": "2026-12-16T16:51:08.025890+09:00",
+      "fetched_at": "2026-12-16T17:01:28.720049+09:00",
       "status": "fetch_failed",
       "error": "HTTPSConnectionPool(host='mizukan.sakura.ne.jp', port=443): Max retries exceeded with url: /suii/no010121.html (Caused by NewConnectionError(\"HTTPSConnection(host='mizukan.sakura.ne.jp', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-16T16:40:00+09:00",
+      "observed_at": "2026-12-16T16:50:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T16:51:08.980032+09:00",
+      "fetched_at": "2026-12-16T17:01:29.650453+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -113,9 +113,9 @@
       "source": "chiba_suibo",
       "level_m": 2.42,
       "status": "ok",
-      "observed_at": "2026-12-16T16:40:00+09:00",
+      "observed_at": "2026-12-16T16:50:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T16:51:08.980032+09:00",
+      "fetched_at": "2026-12-16T17:01:29.650453+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -125,15 +125,15 @@
       "id": "kitainba",
       "name": "北印旛沼",
       "source": "chiba_suibo",
-      "level_m": 2.32,
+      "level_m": 2.33,
       "status": "ok",
-      "observed_at": "2026-12-16T16:40:00+09:00",
+      "observed_at": "2026-12-16T16:50:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T16:51:08.980032+09:00",
+      "fetched_at": "2026-12-16T17:01:29.650453+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "trend": "up",
+      "delta_1h": 0.01
     },
     {
       "id": "nishiinba",
@@ -141,13 +141,13 @@
       "source": "chiba_suibo",
       "level_m": 2.34,
       "status": "ok",
-      "observed_at": "2026-12-16T16:40:00+09:00",
+      "observed_at": "2026-12-16T16:50:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T16:51:08.980032+09:00",
+      "fetched_at": "2026-12-16T17:01:29.650453+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
-      "delta_1h": 0.01
+      "delta_1h": 0.0
     }
   ],
   "facilities": [],
@@ -159,5 +159,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261216-1651.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261216-1701.png"
 }
