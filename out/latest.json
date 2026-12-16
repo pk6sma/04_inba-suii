@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T17:31:41.008509+09:00",
+  "generated_at": "2026-12-16T17:40:59.619952+09:00",
   "sources": {
     "mizukan": {
       "observed_at": null,
-      "fetched_at": "2026-12-16T17:31:40.153787+09:00",
+      "fetched_at": "2026-12-16T17:40:58.869630+09:00",
       "status": "fetch_failed",
       "error": "HTTPSConnectionPool(host='mizukan.sakura.ne.jp', port=443): Max retries exceeded with url: /suii/no010121.html (Caused by NewConnectionError(\"HTTPSConnection(host='mizukan.sakura.ne.jp', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-16T17:20:00+09:00",
+      "observed_at": "2026-12-16T17:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T17:31:40.919953+09:00",
+      "fetched_at": "2026-12-16T17:40:59.584165+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -113,9 +113,9 @@
       "source": "chiba_suibo",
       "level_m": 2.42,
       "status": "ok",
-      "observed_at": "2026-12-16T17:20:00+09:00",
+      "observed_at": "2026-12-16T17:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T17:31:40.919953+09:00",
+      "fetched_at": "2026-12-16T17:40:59.584165+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -127,9 +127,9 @@
       "source": "chiba_suibo",
       "level_m": 2.33,
       "status": "ok",
-      "observed_at": "2026-12-16T17:20:00+09:00",
+      "observed_at": "2026-12-16T17:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T17:31:40.919953+09:00",
+      "fetched_at": "2026-12-16T17:40:59.584165+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -141,9 +141,9 @@
       "source": "chiba_suibo",
       "level_m": 2.34,
       "status": "ok",
-      "observed_at": "2026-12-16T17:20:00+09:00",
+      "observed_at": "2026-12-16T17:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-16T17:31:40.919953+09:00",
+      "fetched_at": "2026-12-16T17:40:59.584165+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -159,5 +159,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261216-1731.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261216-1740.png"
 }
