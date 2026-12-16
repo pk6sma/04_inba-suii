@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T07:20:05.355145+09:00",
+  "generated_at": "2026-12-17T07:21:10.630821+09:00",
   "sources": {
     "mizukan": {
       "observed_at": "2026-12-17T07:10:00+09:00",
-      "fetched_at": "2026-12-17T07:20:04.611105+09:00",
+      "fetched_at": "2026-12-17T07:21:09.912462+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
@@ -12,7 +12,7 @@
     "chiba_suibo": {
       "observed_at": "2026-12-17T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-17T07:20:05.331853+09:00",
+      "fetched_at": "2026-12-17T07:21:10.617288+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2414,
@@ -133,7 +133,7 @@
       "status": "ok",
       "observed_at": "2026-12-17T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-17T07:20:05.331853+09:00",
+      "fetched_at": "2026-12-17T07:21:10.617288+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -147,7 +147,7 @@
       "status": "ok",
       "observed_at": "2026-12-17T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-17T07:20:05.331853+09:00",
+      "fetched_at": "2026-12-17T07:21:10.617288+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -161,7 +161,7 @@
       "status": "ok",
       "observed_at": "2026-12-17T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-17T07:20:05.331853+09:00",
+      "fetched_at": "2026-12-17T07:21:10.617288+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261217-0720.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261217-0721.png"
 }
