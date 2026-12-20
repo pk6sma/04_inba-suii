@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T22:34:43.343062+09:00",
+  "generated_at": "2026-12-20T22:41:18.128281+09:00",
   "sources": {
     "mizukan": {
       "observed_at": "2026-12-20T22:30:00+09:00",
-      "fetched_at": "2026-12-20T22:34:42.763053+09:00",
+      "fetched_at": "2026-12-20T22:41:17.521777+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
       "http_status": 200
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-20T22:20:00+09:00",
+      "observed_at": "2026-12-20T22:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-20T22:34:43.325950+09:00",
+      "fetched_at": "2026-12-20T22:41:18.107853+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -57,7 +57,7 @@
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.03
     },
     {
@@ -70,7 +70,7 @@
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.01
     },
     {
@@ -131,12 +131,12 @@
       "source": "chiba_suibo",
       "level_m": 2.73,
       "status": "ok",
-      "observed_at": "2026-12-20T22:20:00+09:00",
+      "observed_at": "2026-12-20T22:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-20T22:34:43.325950+09:00",
+      "fetched_at": "2026-12-20T22:41:18.107853+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.04
     },
     {
@@ -145,12 +145,12 @@
       "source": "chiba_suibo",
       "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-20T22:20:00+09:00",
+      "observed_at": "2026-12-20T22:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-20T22:34:43.325950+09:00",
+      "fetched_at": "2026-12-20T22:41:18.107853+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.01
     },
     {
@@ -159,13 +159,13 @@
       "source": "chiba_suibo",
       "level_m": 2.44,
       "status": "ok",
-      "observed_at": "2026-12-20T22:20:00+09:00",
+      "observed_at": "2026-12-20T22:30:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-20T22:34:43.325950+09:00",
+      "fetched_at": "2026-12-20T22:41:18.107853+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "up",
-      "delta_1h": -0.01
+      "trend": "flat",
+      "delta_1h": 0.0
     }
   ],
   "facilities": [
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261220-2234.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261220-2241.png"
 }
