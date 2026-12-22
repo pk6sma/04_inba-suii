@@ -1,22 +1,19 @@
 {
-  "generated_at": "2026-12-22T14:01:40.514491+09:00",
+  "generated_at": "2026-12-22T14:11:46.886435+09:00",
   "sources": {
     "mizukan": {
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "fetched_at": "2026-12-22T14:01:39.938441+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
+      "fetched_at": "2026-12-22T14:11:16.554580+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
       "http_status": 200
     },
     "chiba_suibo": {
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "observed_date_inferred": true,
-      "fetched_at": "2026-12-22T14:01:40.496668+09:00",
-      "status": "ok",
-      "encoding": "shift_jis",
-      "response_bytes": 2419,
-      "http_status": 200,
+      "observed_at": null,
+      "fetched_at": "2026-12-22T14:11:16.598338+09:00",
+      "status": "fetch_failed",
+      "error": "HTTPConnectionPool(host='suibo.bousai.pref.chiba.lg.jp', port=80): Read timed out. (read timeout=30)",
       "stale_suspect": false
     }
   },
@@ -25,14 +22,14 @@
       "id": "ajiki",
       "name": "利根川｜安食",
       "source": "mizukan",
-      "level_m": 1.18,
+      "level_m": 1.19,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_0.gif",
       "water_icon_code": "1_0",
       "level": "no_threshold",
       "trend": "up",
-      "delta_1h": 0.08
+      "delta_1h": 0.1
     },
     {
       "id": "nagato",
@@ -40,11 +37,11 @@
       "source": "mizukan",
       "level_m": 1.21,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "water_icon": "ico_010121_suii_1_0.gif",
-      "water_icon_code": "1_0",
+      "observed_at": "2026-12-22T14:00:00+09:00",
+      "water_icon": "ico_010121_suii_1_2.gif",
+      "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "up",
+      "trend": "flat",
       "delta_1h": 0.02
     },
     {
@@ -53,11 +50,11 @@
       "source": "mizukan",
       "level_m": 2.41,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "up",
+      "trend": "flat",
       "delta_1h": 0.01
     },
     {
@@ -66,25 +63,25 @@
       "source": "mizukan",
       "level_m": 4.33,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
       "trend": "flat",
-      "delta_1h": 0.01
+      "delta_1h": 0.0
     },
     {
       "id": "kemigawa",
       "name": "花見川｜検見川",
       "source": "mizukan",
-      "level_m": 1.38,
+      "level_m": 1.36,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "up",
-      "delta_1h": 0.15
+      "trend": "down",
+      "delta_1h": 0.14
     },
     {
       "id": "inba_average",
@@ -92,7 +89,7 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_0_2.gif",
       "water_icon_code": "0_2",
       "level": "no_threshold",
@@ -105,7 +102,7 @@
       "source": "mizukan",
       "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -116,56 +113,50 @@
       "id": "usui_aux",
       "name": "西印旛沼｜臼井（補助値）",
       "source": "mizukan",
-      "level_m": 2.33,
+      "level_m": 2.31,
       "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
+      "observed_at": "2026-12-22T14:00:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "trend": "down",
+      "delta_1h": -0.02
     },
     {
       "id": "kaburagi",
       "name": "高崎川｜鏑木橋",
       "source": "chiba_suibo",
-      "level_m": 2.42,
-      "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "observed_date_inferred": true,
-      "fetched_at": "2026-12-22T14:01:40.496668+09:00",
+      "level_m": null,
+      "status": "fetch_failed",
+      "observed_at": null,
       "stale_suspect": false,
-      "level": "normal",
-      "trend": "down",
-      "delta_1h": -0.01
+      "level": null,
+      "trend": null,
+      "delta_1h": null
     },
     {
       "id": "kitainba",
       "name": "北印旛沼",
       "source": "chiba_suibo",
-      "level_m": 2.31,
-      "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "observed_date_inferred": true,
-      "fetched_at": "2026-12-22T14:01:40.496668+09:00",
+      "level_m": null,
+      "status": "fetch_failed",
+      "observed_at": null,
       "stale_suspect": false,
-      "level": "normal",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "level": null,
+      "trend": null,
+      "delta_1h": null
     },
     {
       "id": "nishiinba",
       "name": "西印旛沼",
       "source": "chiba_suibo",
-      "level_m": 2.33,
-      "status": "ok",
-      "observed_at": "2026-12-22T13:50:00+09:00",
-      "observed_date_inferred": true,
-      "fetched_at": "2026-12-22T14:01:40.496668+09:00",
+      "level_m": null,
+      "status": "fetch_failed",
+      "observed_at": null,
       "stale_suspect": false,
-      "level": "normal",
-      "trend": "flat",
-      "delta_1h": 0.0
+      "level": null,
+      "trend": null,
+      "delta_1h": null
     }
   ],
   "facilities": [
@@ -228,11 +219,11 @@
   ],
   "summary": {
     "with_threshold": 3,
-    "all_below": true,
-    "fetched": 11,
-    "failed": 0,
+    "all_below": null,
+    "fetched": 8,
+    "failed": 3,
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261222-1401.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261222-1411.png"
 }
