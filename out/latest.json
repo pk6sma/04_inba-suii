@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T12:41:24.249551+09:00",
+  "generated_at": "2026-12-23T12:51:35.297810+09:00",
   "sources": {
     "mizukan": {
-      "observed_at": "2026-12-23T12:30:00+09:00",
-      "fetched_at": "2026-12-23T12:41:13.841717+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
+      "fetched_at": "2026-12-23T12:51:22.963434+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
@@ -11,9 +11,9 @@
     },
     "chiba_suibo": {
       "observed_at": null,
-      "fetched_at": "2026-12-23T12:41:13.936977+09:00",
+      "fetched_at": "2026-12-23T12:51:23.029523+09:00",
       "status": "fetch_failed",
-      "error": "HTTPConnectionPool(host='suibo.bousai.pref.chiba.lg.jp', port=80): Max retries exceeded with url: /mobile/river/status_3_1_0.html (Caused by ConnectTimeoutError(<HTTPConnection(host='suibo.bousai.pref.chiba.lg.jp', port=80) at 0x7fc8a9388e90>, 'Connection to suibo.bousai.pref.chiba.lg.jp timed out. (connect timeout=10)'))",
+      "error": "HTTPConnectionPool(host='suibo.bousai.pref.chiba.lg.jp', port=80): Max retries exceeded with url: /mobile/river/status_3_1_0.html (Caused by ConnectTimeoutError(<HTTPConnection(host='suibo.bousai.pref.chiba.lg.jp', port=80) at 0x7fe4511910d0>, 'Connection to suibo.bousai.pref.chiba.lg.jp timed out. (connect timeout=10)'))",
       "stale_suspect": false
     }
   },
@@ -24,25 +24,25 @@
       "source": "mizukan",
       "level_m": 0.98,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
-      "water_icon": "ico_010121_suii_1_1.gif",
-      "water_icon_code": "1_1",
+      "observed_at": "2026-12-23T12:40:00+09:00",
+      "water_icon": "ico_010121_suii_1_2.gif",
+      "water_icon_code": "1_2",
       "level": "no_threshold",
       "trend": "flat",
-      "delta_1h": -0.09
+      "delta_1h": -0.1
     },
     {
       "id": "nagato",
       "name": "長門川",
       "source": "mizukan",
-      "level_m": 1.07,
+      "level_m": 1.05,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
-      "water_icon": "ico_010121_suii_1_0.gif",
-      "water_icon_code": "1_0",
+      "observed_at": "2026-12-23T12:40:00+09:00",
+      "water_icon": "ico_010121_suii_1_1.gif",
+      "water_icon_code": "1_1",
       "level": "no_threshold",
-      "trend": "flat",
-      "delta_1h": -0.01
+      "trend": "down",
+      "delta_1h": -0.04
     },
     {
       "id": "hatori",
@@ -50,7 +50,7 @@
       "source": "mizukan",
       "level_m": 2.4,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -63,7 +63,7 @@
       "source": "mizukan",
       "level_m": 4.34,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -74,13 +74,13 @@
       "id": "kemigawa",
       "name": "花見川｜検見川",
       "source": "mizukan",
-      "level_m": 1.06,
+      "level_m": 1.07,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
-      "trend": "flat",
+      "trend": "up",
       "delta_1h": 0.21
     },
     {
@@ -89,7 +89,7 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_0_2.gif",
       "water_icon_code": "0_2",
       "level": "no_threshold",
@@ -102,7 +102,7 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -115,7 +115,7 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-23T12:30:00+09:00",
+      "observed_at": "2026-12-23T12:40:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -225,5 +225,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261223-1241.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261223-1251.png"
 }
