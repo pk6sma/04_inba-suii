@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T07:16:11.015350+09:00",
+  "generated_at": "2026-12-24T07:21:13.640799+09:00",
   "sources": {
     "mizukan": {
       "observed_at": "2026-12-24T07:10:00+09:00",
-      "fetched_at": "2026-12-24T07:16:10.303208+09:00",
+      "fetched_at": "2026-12-24T07:21:13.035454+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
@@ -12,7 +12,7 @@
     "chiba_suibo": {
       "observed_at": "2026-12-24T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-24T07:16:10.991562+09:00",
+      "fetched_at": "2026-12-24T07:21:13.622294+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -133,10 +133,10 @@
       "status": "ok",
       "observed_at": "2026-12-24T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-24T07:16:10.991562+09:00",
+      "fetched_at": "2026-12-24T07:21:13.622294+09:00",
       "stale_suspect": false,
       "level": "normal",
-      "trend": "down",
+      "trend": "flat",
       "delta_1h": -0.04
     },
     {
@@ -147,7 +147,7 @@
       "status": "ok",
       "observed_at": "2026-12-24T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-24T07:16:10.991562+09:00",
+      "fetched_at": "2026-12-24T07:21:13.622294+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -161,7 +161,7 @@
       "status": "ok",
       "observed_at": "2026-12-24T07:10:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-24T07:16:10.991562+09:00",
+      "fetched_at": "2026-12-24T07:21:13.622294+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261224-0716.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261224-0721.png"
 }
