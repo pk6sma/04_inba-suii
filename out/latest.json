@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T07:11:11.379246+09:00",
+  "generated_at": "2026-12-26T07:13:54.669329+09:00",
   "sources": {
     "mizukan": {
-      "observed_at": "2026-12-26T07:00:00+09:00",
-      "fetched_at": "2026-12-26T07:11:10.701403+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
+      "fetched_at": "2026-12-26T07:13:54.104093+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 4123,
@@ -12,7 +12,7 @@
     "chiba_suibo": {
       "observed_at": "2026-12-26T07:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-26T07:11:11.366615+09:00",
+      "fetched_at": "2026-12-26T07:13:54.653131+09:00",
       "status": "ok",
       "encoding": "shift_jis",
       "response_bytes": 2419,
@@ -25,14 +25,14 @@
       "id": "ajiki",
       "name": "利根川｜安食",
       "source": "mizukan",
-      "level_m": 1.14,
+      "level_m": 1.15,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_0.gif",
       "water_icon_code": "1_0",
       "level": "no_threshold",
       "trend": "up",
-      "delta_1h": 0.11
+      "delta_1h": 0.06
     },
     {
       "id": "nagato",
@@ -40,7 +40,7 @@
       "source": "mizukan",
       "level_m": 1.26,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -53,12 +53,12 @@
       "source": "mizukan",
       "level_m": 2.43,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
       "trend": "flat",
-      "delta_1h": 0.0
+      "delta_1h": -0.01
     },
     {
       "id": "amado",
@@ -66,7 +66,7 @@
       "source": "mizukan",
       "level_m": 4.39,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -77,9 +77,9 @@
       "id": "kemigawa",
       "name": "花見川｜検見川",
       "source": "mizukan",
-      "level_m": 1.62,
+      "level_m": 1.66,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -90,14 +90,14 @@
       "id": "inba_average",
       "name": "印旛沼平均",
       "source": "mizukan",
-      "level_m": 2.31,
+      "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
-      "water_icon": "ico_010121_suii_0_2.gif",
-      "water_icon_code": "0_2",
+      "observed_at": "2026-12-26T07:10:00+09:00",
+      "water_icon": "ico_010121_suii_0_0.gif",
+      "water_icon_code": "0_0",
       "level": "no_threshold",
-      "trend": "flat",
-      "delta_1h": -0.01
+      "trend": "up",
+      "delta_1h": 0.0
     },
     {
       "id": "yoshitaka_aux",
@@ -105,7 +105,7 @@
       "source": "mizukan",
       "level_m": 2.3,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
@@ -118,12 +118,12 @@
       "source": "mizukan",
       "level_m": 2.32,
       "status": "ok",
-      "observed_at": "2026-12-26T07:00:00+09:00",
+      "observed_at": "2026-12-26T07:10:00+09:00",
       "water_icon": "ico_010121_suii_1_2.gif",
       "water_icon_code": "1_2",
       "level": "no_threshold",
       "trend": "flat",
-      "delta_1h": -0.01
+      "delta_1h": 0.0
     },
     {
       "id": "kaburagi",
@@ -133,7 +133,7 @@
       "status": "ok",
       "observed_at": "2026-12-26T07:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-26T07:11:11.366615+09:00",
+      "fetched_at": "2026-12-26T07:13:54.653131+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -147,7 +147,7 @@
       "status": "ok",
       "observed_at": "2026-12-26T07:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-26T07:11:11.366615+09:00",
+      "fetched_at": "2026-12-26T07:13:54.653131+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -161,7 +161,7 @@
       "status": "ok",
       "observed_at": "2026-12-26T07:00:00+09:00",
       "observed_date_inferred": true,
-      "fetched_at": "2026-12-26T07:11:11.366615+09:00",
+      "fetched_at": "2026-12-26T07:13:54.653131+09:00",
       "stale_suspect": false,
       "level": "normal",
       "trend": "flat",
@@ -234,5 +234,5 @@
     "stale": 0
   },
   "events": [],
-  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261226-0711.png"
+  "card_url": "https://raw.githubusercontent.com/pk6sma/04_inba-suii/master/out/cards/regular_20261226-0713.png"
 }
