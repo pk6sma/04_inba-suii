@@ -2,50 +2,50 @@
   "stations": {
     "ajiki": {
       "level": "no_threshold",
-      "level_m": 1.07,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "level_m": 1.06,
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "nagato": {
       "level": "no_threshold",
       "level_m": 1.14,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "hatori": {
       "level": "no_threshold",
       "level_m": 2.41,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "amado": {
       "level": "no_threshold",
       "level_m": 4.38,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "kemigawa": {
       "level": "no_threshold",
-      "level_m": 0.77,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "level_m": 0.72,
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "inba_average": {
       "level": "no_threshold",
       "level_m": 2.34,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "yoshitaka_aux": {
       "level": "no_threshold",
       "level_m": 2.33,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "usui_aux": {
       "level": "no_threshold",
       "level_m": 2.34,
-      "observed_at": "2026-12-29T23:50:00+09:00",
+      "observed_at": "2026-12-30T00:00:00+09:00",
       "last_events": {}
     },
     "kaburagi": {
@@ -69,5 +69,5 @@
       "last_events": {}
     }
   },
-  "updated_at": "2026-12-30T00:01:47.962723+09:00"
+  "updated_at": "2026-12-30T00:11:29.061298+09:00"
 }
